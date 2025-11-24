@@ -471,6 +471,9 @@ int Routed_Device_Service_Approval(
     uint8_t *apdu_buff,
     uint8_t invoke_id);
 
+    /* Livelink custom code*/
+    bool hasObjectChanged(BACNET_WRITE_PROPERTY_DATA* outObject);
+
 #ifdef __cplusplus
 }
 #endif /* __cplusplus */

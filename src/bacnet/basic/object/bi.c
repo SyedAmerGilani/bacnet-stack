@@ -1338,7 +1338,7 @@ uint32_t Binary_Input_Create(uint32_t object_instance)
             shall be initialized to a value that is unique within the
             responding BACnet-user device. The method used to generate
             the object identifier is a local matter.*/
-        object_instance = Keylist_Next_Empty_Key(Object_List, 1);
+        object_instance = Keylist_Next_Empty_Key(Object_List, 0);
     }
 
     pObject = Binary_Input_Object(object_instance);
