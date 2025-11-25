@@ -85,14 +85,16 @@ __inline int c99_snprintf(char *outBuf, size_t size, const char *format, ...)
 #endif
 
 /* some common min/max as defined in windef.h */
-#ifndef NOMINMAX
+#if !defined(NOMINMAX) && !defined(__cplusplus)
 #ifndef max
 #define max(a, b) (((a) > (b)) ? (a) : (b))
 #endif
 #ifndef min
 #define min(a, b) (((a) < (b)) ? (a) : (b))
 #endif
-#endif /* NOMINMAX */
+#elif defined(__cplusplus) /* NOMINMAX */
+#include <algorithm>
+#endif
 
 #if defined(__MINGW32__)
 #define BACNET_STACK_FALLTHROUGH() /* fall through */
