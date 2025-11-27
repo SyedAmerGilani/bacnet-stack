@@ -1094,7 +1094,7 @@ void dlenv_init(void)
         fprintf(stderr, "BACNET_IFACE=%s\n", pEnv ? pEnv : "none");
     }
     if (!datalink_init(pEnv)) {
-        exit(1);
+        //exit(1);
     }
     /* === POST INIT - After the Datalink is Initialized === */
 #if (MAX_TSM_TRANSACTIONS)
