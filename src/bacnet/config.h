@@ -123,10 +123,10 @@
 
 /* Define your Vendor Identifier assigned by ASHRAE */
 #if !defined(BACNET_VENDOR_ID)
-#define BACNET_VENDOR_ID 1208
+#define BACNET_VENDOR_ID 260
 #endif
 #if !defined(BACNET_VENDOR_NAME)
-#define BACNET_VENDOR_NAME "TRILUX GmbH & Co KG"
+#define BACNET_VENDOR_NAME "BACnet Stack at SourceForge"
 #endif
 
 /* Max number of bytes in an APDU. */
